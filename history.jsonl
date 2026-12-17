@@ -58,3 +58,4 @@
 {"kind": "not_scored", "schema_version": 1, "created_at": "2026-12-15T00:02:49Z", "run_url": "https://github.com/fremontcw/receipt-sentinel/actions/runs/49425231024", "reason": "provider rejected the request (exit 2)"}
 {"kind": "not_scored", "schema_version": 1, "created_at": "2026-12-16T01:47:35Z", "run_url": "https://github.com/fremontcw/receipt-sentinel/actions/runs/49695757337", "reason": "provider rejected the request (exit 2)"}
 {"kind": "not_scored", "schema_version": 1, "created_at": "2026-12-16T16:32:35Z", "run_url": "https://github.com/fremontcw/receipt-sentinel/actions/runs/49847221436", "reason": "provider rejected the request (exit 2)"}
+{"kind": "not_scored", "schema_version": 1, "created_at": "2026-12-17T12:10:27Z", "run_url": "https://github.com/fremontcw/receipt-sentinel/actions/runs/50049522673", "reason": "provider rejected the request (exit 2)"}
